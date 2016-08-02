@@ -1,0 +1,1 @@
+Hey guys - Just wanted to say that this is awesome! This transfers files between my Mac and PCs way faster than other LAN messenger tools do... Keep up the good work!!
